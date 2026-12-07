@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 便携运行时与第三方依赖：本仓库只发布源码，不打包
+runtime/
+pylibs/
+
+# 运行期产物与临时文件
+outputs/
+work/
+*.bin
+*.log
+*.pcap
+
+# 虚拟环境 / 编辑器 / 本地私有配置
+.venv/
+.env
+*.bak
+.idea/
+.vscode/

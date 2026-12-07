@@ -1,0 +1,30 @@
+{
+  "1774325288|85229568|82646672": {
+    "name": "优动漫PAINT 4.0.5.0 个人版",
+    "kind": "PRO",
+    "rvas": {
+      "global_obj": 78541744,
+      "model_vt": 62906472,
+      "manager_vt": 62926328,
+      "setter": 22666544,
+      "panel_update": 23594912,
+      "notify": 22668432,
+      "wheel_ctrl_vt": 62973664
+    },
+    "note": "本机 2026-11-05 实测：layout OK、commit 294ms"
+  },
+  "1769058674|87724032|85141664": {
+    "name": "优动漫PAINT 4.0.5.0 EX版",
+    "kind": "EX",
+    "rvas": {
+      "global_obj": 80544688,
+      "model_vt": 64627992,
+      "manager_vt": 64647936,
+      "setter": 23950064,
+      "panel_update": 24929664,
+      "notify": 23951952,
+      "wheel_ctrl_vt": 64697376
+    },
+    "note": "偏移由磁盘推得：虚表走 RTTI，函数走 rel32/RIP 通配特征（notify 6/6、panel_update 5/5），全局指针从取管家函数推出；setter 与 notify 间距 0x760 与 PRO 一致。运行时未验证。"
+  }
+}
